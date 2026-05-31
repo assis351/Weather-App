@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clima ao Vivo</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <main class="card">
+        <div class="status">Detectando localização...</div>
+
+        <section class="weather hidden" id="weatherCard">
+            <div class="location" id="location"></div>
+            <div class="temperature" id="temperature"></div>
+            <div class="description" id="description"></div>
+            <div class="details">
+                <div><strong>Vento</strong><span id="wind"></span></div>
+                <div><strong>Direção</strong><span id="windDirection"></span></div>
+                <div><strong>Hora</strong><span id="time"></span></div>
+            </div>
+        </section>
+
+        <button class="refresh" id="refreshBtn">Atualizar clima</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
